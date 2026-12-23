@@ -1,0 +1,818 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>狗爹中文版_域名注册与建站_网站托管与云服务</title>
+<meta name="description" content="狗爹中文版提供域名注册、抢注、建站模板、云主机与网站托管的一站式服务，全程中文界面与本地化客服，助力中小企业快速上线并安全运营。">
+<meta name="keywords" content="狗爹中文版,域名注册,域名抢注,建站模板,网站托管,云主机,SSL证书,企业邮箱">
+<meta name="author" content="狗爹中文版">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="狗爹中文版_域名注册与建站_网站托管与云服务">
+<meta property="og:description" content="中文界面、本地客服、一键备案的域名注册与建站平台，狗爹中文版让企业上线更简单。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#12355b">
+<style>
+:root{
+  --brand:#12355b;
+  --brand-2:#1f6fb2;
+  --accent:#f0a13a;
+  --ink:#101a24;
+  --muted:#5a6a7a;
+  --line:#dbe4ec;
+  --bg:#f4f8fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(18,53,91,.10);
+  --max:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 clamp(14px,3vw,28px)}
+.skip{position:absolute;left:-9999px;top:0;background:#fff;padding:10px 16px;z-index:99}
+.skip:focus{left:12px;top:12px}
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;gap:16px;min-height:66px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.18rem;color:var(--brand);letter-spacing:.5px;flex:0 0 auto}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.9rem;
+}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;gap:6px;list-style:none;margin:0;padding:0}
+nav.main a{
+  display:block;padding:8px 12px;border-radius:9px;color:var(--ink);
+  font-weight:600;font-size:.95rem;transition:background .2s,color .2s;
+}
+nav.main a:hover,nav.main a:focus{background:#e9f2fa;color:var(--brand);text-decoration:none}
+nav.main a.active{background:var(--brand);color:#fff}
+.burger{
+  display:none;margin-left:auto;background:#fff;border:1px solid var(--line);
+  border-radius:10px;padding:9px 12px;font-size:.95rem;font-weight:700;color:var(--brand);cursor:pointer;
+}
+.cta-small{
+  background:var(--accent);color:#231a06;font-weight:800;padding:9px 16px;border-radius:10px;
+  border:0;cursor:pointer;font-size:.95rem;transition:transform .18s,filter .18s;
+}
+.cta-small:hover{filter:brightness(1.06);transform:translateY(-1px)}
+@media (max-width:1024px){
+  nav.main a{padding:8px 9px;font-size:.9rem}
+  .cta-small{display:none}
+}
+@media (max-width:768px){
+  .burger{display:block}
+  nav.main{
+    position:absolute;left:0;right:0;top:66px;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    display:none;padding:10px clamp(14px,3vw,28px) 18px;
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:4px}
+  nav.main a{padding:12px 10px;font-size:1rem}
+}
+/* Hero */
+.hero{
+  background:radial-gradient(1200px 500px at 80% -10%,#1f6fb2 0%,transparent 60%),linear-gradient(160deg,#12355b,#0d2645 70%);
+  color:#eaf2fa;padding:clamp(38px,7vw,80px) 0 clamp(44px,7vw,86px);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(20px,4vw,48px);align-items:center}
+.eyebrow{
+  display:inline-block;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);
+  color:#dbe9f7;font-size:.85rem;font-weight:700;padding:6px 13px;border-radius:999px;margin-bottom:16px;
+}
+h1{font-size:clamp(1.75rem,4.4vw,2.9rem);line-height:1.28;margin:0 0 16px;letter-spacing:.5px}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:#c9dbee;margin:0 0 24px;max-width:52ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+.btn{
+  display:inline-block;padding:13px 24px;border-radius:11px;font-weight:800;border:0;cursor:pointer;
+  font-size:1rem;transition:transform .18s,box-shadow .18s,filter .18s;
+}
+.btn-primary{background:var(--accent);color:#231a06}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(240,161,58,.35);filter:brightness(1.05)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.2)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:30px}
+.stat{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:14px}
+.stat b{display:block;font-size:clamp(1.15rem,2.4vw,1.5rem);color:#fff}
+.stat span{font-size:.82rem;color:#b8cde2}
+.hero-art{
+  border-radius:18px;overflow:hidden;border:1px solid rgba(255,255,255,.2);
+  box-shadow:0 24px 50px rgba(0,0,0,.3);background:#0b1f38;
+}
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-art{order:-1}
+}
+/* Section basics */
+section{padding:clamp(38px,6vw,70px) 0}
+.sec-head{max-width:760px;margin-bottom:clamp(20px,3vw,34px)}
+.sec-head h2{font-size:clamp(1.4rem,2.8vw,1.95rem);margin:0 0 10px;color:var(--brand);letter-spacing:.4px}
+.sec-head p{margin:0;color:var(--muted)}
+h3{font-size:1.08rem;margin:0 0 8px;color:var(--brand)}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+/* Toolbar / filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:22px}
+.search-box{display:flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:11px;padding:8px 12px;flex:1 1 240px;min-width:210px}
+.search-box input{border:0;outline:0;font-size:.98rem;flex:1;background:transparent;color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 15px;font-size:.9rem;
+  cursor:pointer;color:var(--muted);font-weight:600;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.hint{font-size:.88rem;color:var(--muted);margin:0 0 16px}
+/* Cards grid */
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(265px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px;
+  display:flex;flex-direction:column;gap:10px;box-shadow:0 2px 10px rgba(18,53,91,.05);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b9d2e8}
+.card .tag{
+  align-self:flex-start;font-size:.76rem;font-weight:800;letter-spacing:.4px;
+  background:#eaf3fb;color:var(--brand-2);padding:4px 10px;border-radius:999px;
+}
+.card p{margin:0;color:var(--muted);font-size:.94rem}
+.card .price{font-weight:800;color:var(--brand);font-size:1.05rem;margin-top:auto;padding-top:8px}
+.card .price small{font-weight:600;color:var(--muted);font-size:.82rem}
+.card-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:8px;padding:6px 11px;font-size:.84rem;
+  cursor:pointer;color:var(--muted);font-weight:700;transition:all .16s;
+}
+.mini:hover{border-color:var(--brand-2);color:var(--brand)}
+.mini.liked{background:#eaf3fb;border-color:var(--brand-2);color:var(--brand)}
+.mini.saved{background:#fdf0dd;border-color:var(--accent);color:#8a5a0b}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:34px 10px}
+/* Feature list */
+.features{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.feature{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px;transition:transform .2s,box-shadow .2s}
+.feature:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.feature .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:1.2rem;
+  background:#eaf3fb;color:var(--brand-2);margin-bottom:12px;font-weight:800;
+}
+/* Steps */
+.steps{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));counter-reset:s}
+.step{background:#fff;border-left:4px solid var(--brand-2);border-radius:12px;padding:18px 18px 18px 20px;box-shadow:0 2px 10px rgba(18,53,91,.05)}
+.step .num{font-weight:800;color:var(--accent);font-size:.9rem;letter-spacing:1px}
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:17px 20px;font-size:1rem;
+  font-weight:700;color:var(--brand);cursor:pointer;display:flex;justify-content:space-between;gap:14px;align-items:center;
+}
+.faq-q:hover{background:#f6fafd}
+.faq-q .sign{flex:0 0 auto;font-weight:800;color:var(--brand-2);transition:transform .2s}
+.faq-item.open .faq-q .sign{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 20px;color:var(--muted)}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:18px}
+/* News timeline */
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:16px}
+.timeline li{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px 20px;
+  border-left:4px solid var(--accent);
+}
+.timeline time{display:block;font-size:.83rem;color:var(--brand-2);font-weight:800;margin-bottom:6px;letter-spacing:.4px}
+.timeline p{margin:0;color:var(--muted);font-size:.95rem}
+/* CTA band */
+.cta-band{
+  background:linear-gradient(140deg,#12355b,#1f6fb2);color:#eaf2fa;border-radius:18px;
+  padding:clamp(26px,4vw,44px);display:grid;grid-template-columns:1.4fr 1fr;gap:22px;align-items:center;
+}
+.cta-band h2{font-size:clamp(1.3rem,2.6vw,1.8rem);margin:0 0 8px;color:#fff}
+.cta-band p{margin:0;color:#c9dbee}
+.cta-band .copy-row{display:flex;flex-wrap:wrap;gap:10px;justify-content:flex-end}
+@media (max-width:820px){
+  .cta-band{grid-template-columns:1fr}
+  .cta-band .copy-row{justify-content:flex-start}
+}
+/* Footer */
+footer.site{background:#0d2645;color:#c7d8ea;padding:clamp(34px,5vw,58px) 0 26px;margin-top:8px}
+.foot-grid{display:grid;gap:26px;grid-template-columns:1.5fr 1fr 1fr 1fr}
+footer.site h4{color:#fff;font-size:1rem;margin:0 0 12px}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+footer.site a{color:#bcd0e5;font-size:.93rem}
+footer.site a:hover{color:#fff}
+footer.site p{font-size:.93rem;color:#a9c0d7;margin:0}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:28px;padding-top:18px;font-size:.85rem;color:#8fa9c2;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between}
+@media (max-width:820px){
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:520px){
+  .foot-grid{grid-template-columns:1fr}
+}
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,26px);
+  background:#10233c;color:#fff;padding:12px 22px;border-radius:999px;font-size:.92rem;font-weight:600;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;box-shadow:0 12px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.backtop{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;border:0;
+  background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;z-index:120;
+}
+.backtop.show{opacity:1;pointer-events:auto}
+.backtop:hover{transform:translateY(-3px)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(10,22,38,.6);display:none;place-items:center;z-index:180;padding:18px;
+}
+.modal-mask.open{display:grid}
+.modal{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;padding:26px;box-shadow:0 24px 60px rgba(0,0,0,.3);
+  max-height:86vh;overflow:auto;
+}
+.modal h3{margin:0 0 10px;color:var(--brand);font-size:1.15rem}
+.modal p{color:var(--muted);font-size:.95rem}
+.modal .close{
+  float:right;border:0;background:#f0f4f8;border-radius:8px;width:32px;height:32px;cursor:pointer;color:var(--muted);font-weight:800;
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"狗爹中文版",
+  "alternateName":"Goudie Chinese Edition",
+  "url":"https://example.com/",
+  "description":"狗爹中文版是提供域名注册、域名抢注、建站模板、云主机与网站托管的中文服务平台，支持中文界面与本地化客服。",
+  "foundingDate":"2016-05-18",
+  "areaServed":{"@type":"Country","name":"中国"},
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "contactType":"customer support",
+    "telephone":"+86-400-800-1024",
+    "availableLanguage":["zh-CN"]
+  },
+  "sameAs":["https://example.com/blog","https://example.com/help"]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#products">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="狗爹中文版首页">
+      <span class="mark" aria-hidden="true">域</span>
+      狗爹中文版
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="mainnav">菜单</button>
+    <nav class="main" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#products">产品中心</a></li>
+        <li><a href="#advantages">平台优势</a></li>
+        <li><a href="#build">建站流程</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#news">行业资讯</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">中文界面 · 本地支付 · 7×24 响应</span>
+        <h1>狗爹中文版：让域名注册与建站一次搞定</h1>
+        <p class="lead">狗爹中文版把域名查询、注册、续费、域名抢注、DNS 解析、SSL 证书与建站模板整合在同一套中文后台里。企业无需在多个平台之间来回切换，从选名到上线，最快当天完成。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">查看产品与价格</a>
+          <a class="btn btn-ghost" href="#build">了解建站流程</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>380万+</b><span>累计托管域名</span></div>
+          <div class="stat"><b>99.95%</b><span>解析服务可用率</span></div>
+          <div class="stat"><b>26 万</b><span>中小企业用户</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1000&q=70" alt="狗爹中文版控制台中的域名解析与网站托管示意画面" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section id="products" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>产品中心：域名、建站、托管一站配齐</h2>
+        <p>以下为狗爹中文版当前主推的核心服务。支持标签筛选与关键词搜索，输入“域名”“SSL”“邮件”等词汇即可快速定位。</p>
+      </div>
+
+      <div class="toolbar">
+        <label class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="searchInput" placeholder="搜索产品名称或用途，如：域名 证书 建站" aria-label="搜索产品">
+        </label>
+        <div class="chips" id="chips" role="group" aria-label="按类别筛选">
+          <button class="chip on" data-cat="all">全部</button>
+          <button class="chip" data-cat="domain">域名服务</button>
+          <button class="chip" data-cat="site">建站工具</button>
+          <button class="chip" data-cat="cloud">云与托管</button>
+          <button class="chip" data-cat="secure">安全与邮箱</button>
+        </div>
+      </div>
+      <p class="hint" id="hint">共显示 8 项服务。</p>
+
+      <div class="grid" id="cardGrid">
+        <article class="card" data-cat="domain" data-key="域名注册 中文域名 新顶级域名 com cn">
+          <span class="tag">域名服务</span>
+          <h3>.com / .cn 域名注册</h3>
+          <p>实时查询与批量注册，支持中文域名与 IDN 域名转码。首年优惠价，续费价格公开透明，管理入口全部中文化。</p>
+          <div class="price">¥29 起 <small>/ 首年</small></div>
+          <div class="card-actions">
+            <button class="mini like" data-base="126">点赞 <span class="cnt">126</span></button>
+            <button class="mini save">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="domain" data-key="域名抢注 过期域名 竞价 域名交易">
+          <span class="tag">域名服务</span>
+          <h3>过期域名抢注</h3>
+          <p>覆盖多家注册商掉落池，支持域名估值参考、订阅提醒与自动出价策略，帮助品牌提前锁定有价值的行业域名。</p>
+          <div class="price">¥88 起 <small>/ 次</small></div>
+          <div class="card-actions">
+            <button class="mini like" data-base="74">点赞 <span class="cnt">74</span></button>
+            <button class="mini save">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="site" data-key="建站 模板 企业官网 电商 小程序">
+          <span class="tag">建站工具</span>
+          <h3>可视化建站模板</h3>
+          <p>三百余套中文行业模板，拖拽式编辑，PC、平板与手机端自适应。绑定域名后自动生成 HTTPS 访问，无需单独配置。</p>
+          <div class="price">¥0 起 <small>/ 基础版</small></div>
+          <div class="card-actions">
+            <button class="mini like" data-base="183">点赞 <span class="cnt">183</span></button>
+            <button class="mini save">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="cloud" data-key="云主机 服务器 网站托管 弹性扩展">
+          <span class="tag">云与托管</span>
+          <h3>云主机与网站托管</h3>
+          <p>多地机房可选，按需升配 CPU、内存与带宽。提供快照备份、自动监控与一键回滚，适合企业官网与业务系统长期运行。</p>
+          <div class="price">¥39 起 <small>/ 月</small></div>
+          <div class="card-actions">
+            <button class="mini like" data-base="95">点赞 <span class="cnt">95</span></button>
+            <button class="mini save">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="cloud" data-key="CDN 加速 静态资源 全球节点">
+          <span class="tag">云与托管</span>
+          <h3>内容分发与加速</h3>
+          <p>静态资源就近分发，图片、脚本与视频加载更稳定。控制台可查看命中率、回源流量与访问地域分布，中文图表一目了然。</p>
+          <div class="price">¥0.18 起 <small>/ GB</small></div>
+          <div class="card-actions">
+            <button class="mini like" data-base="58">点赞 <span class="cnt">58</span></button>
+            <button class="mini save">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="secure" data-key="SSL证书 HTTPS 网站加密 通配符">
+          <span class="tag">安全与邮箱</span>
+          <h3>SSL 证书与 HTTPS</h3>
+          <p>域名型、组织型与通配符证书齐全，支持自动部署与到期提醒。签发完成后即时生效，浏览器地址栏显示安全锁标识。</p>
+          <div class="price">¥68 起 <small>/ 年</small></div>
+          <div class="card-actions">
+            <button class="mini like" data-base="112">点赞 <span class="cnt">112</span></button>
+            <button class="mini save">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="secure" data-key="企业邮箱 邮件 稳定 反垃圾">
+          <span class="tag">安全与邮箱</span>
+          <h3>企业邮箱</h3>
+          <p>以自有域名作为邮箱后缀，支持别名分组、邮件归档与多端同步。内置反垃圾与病毒过滤策略，减少客户往来邮件遗漏。</p>
+          <div class="price">¥25 起 <small>/ 账号 / 年</small></div>
+          <div class="card-actions">
+            <button class="mini like" data-base="66">点赞 <span class="cnt">66</span></button>
+            <button class="mini save">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="site" data-key="备案 建站服务 网站上线 技术支持">
+          <span class="tag">建站工具</span>
+          <h3>网站上线协助</h3>
+          <p>中文顾问协助完成域名实名、ICP 备案材料整理与解析配置，常见问题以图文步骤说明，减少反复沟通与等待时间。</p>
+          <div class="price">¥199 起 <small>/ 次</small></div>
+          <div class="card-actions">
+            <button class="mini like" data-base="140">点赞 <span class="cnt">140</span></button>
+            <button class="mini save">收藏</button>
+          </div>
+        </article>
+
+        <p class="empty" id="emptyMsg" hidden>没有匹配的服务，换个关键词试试。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="advantages">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>平台优势：为什么选择狗爹中文版</h2>
+        <p>对多数中小企业来说，域名和网站上线并不复杂，复杂的是沟通成本。狗爹中文版把界面、文档、账单与客服全部中文化，把不确定性降到最低。</p>
+      </div>
+      <div class="features">
+        <div class="feature">
+          <div class="ico" aria-hidden="true">中</div>
+          <h3>全中文后台</h3>
+          <p>从域名查询、解析记录到发票申请，每一处菜单、提示和报错信息均使用中文表述，新同事接手也不会看不懂。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">价</div>
+          <h3>价格公开透明</h3>
+          <p>首年价格与续费价格分开展示，域名转移、解析条数与证书费用提前列明，不会在续费时出现意料之外的加价。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">服</div>
+          <h3>本地化技术支持</h3>
+          <p>工单、电话与在线咨询三种渠道，中文工程师协助排查解析不生效、证书部署失败、邮件投递异常等具体问题。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">稳</div>
+          <h3>稳定的解析与托管</h3>
+          <p>多地多节点解析集群，配合健康检查与自动切换策略。云主机提供定时快照，误操作时可快速回滚到上一版本。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">安</div>
+          <h3>账号与资产安全</h3>
+          <p>支持二次验证、登录提醒与域名转移锁，重要操作需邮件确认。域名、证书与主机资产集中在同一账号下便于审计。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">省</div>
+          <h3>一站式省心采购</h3>
+          <p>域名、建站、SSL、邮箱与云主机在同一张账单中结算，财务对账更简单，也避免了多平台续费日期分散的麻烦。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="build" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>建站流程：四步把网站放到互联网上</h2>
+        <p>下面是狗爹中文版用户最常见的上线路径。每一步都有明确的完成标准，新手按顺序操作即可。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="num">STEP 01</div>
+          <h3>选定并注册域名</h3>
+          <p>在查询框输入品牌名或行业词，对比 .com、.cn 与相关新顶级域名的可注册状态。确认后填写实名信息并完成注册。</p>
+        </div>
+        <div class="step">
+          <div class="num">STEP 02</div>
+          <h3>选择建站或托管方案</h3>
+          <p>纯展示型官网可选模板建站，业务系统建议搭配云主机。选定后系统会自动给出配置建议与预估带宽。</p>
+        </div>
+        <div class="step">
+          <div class="num">STEP 03</div>
+          <h3>完成解析与加密</h3>
+          <p>在中文控制台添加 A 记录或 CNAME 记录，同步申请并部署 SSL 证书。解析生效后，全站即可通过 HTTPS 访问。</p>
+        </div>
+        <div class="step">
+          <div class="num">STEP 04</div>
+          <h3>上线检查与备案</h3>
+          <p>按检查清单核对首页加载、移动端显示、表单提交与邮件收发。需要备案的站点可预约中文顾问协助整理材料。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>常见问题：关于域名与建站的十个高频疑问</h2>
+        <p>点击问题即可展开答案。仍无法解决时，可通过页面底部入口提交工单，中文工程师将按顺序响应。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">狗爹中文版支持哪些付款方式？<span class="sign">+</span></button>
+          <div class="faq-a"><p>支持主流在线支付、企业对公转账与预存款充值。企业用户可在结算页选择开具增值税普通发票或专用发票，发票信息可在后台随时修改。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">域名注册完成后多久可以解析使用？<span class="sign">+</span></button>
+          <div class="faq-a"><p>域名注册成功后立即可在控制台添加解析记录。实际生效时间取决于各地递归服务器的缓存刷新，通常在十分钟到两小时之间，个别地区可能需要更久。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">域名到期后有没有宽限期？<span class="sign">+</span></button>
+          <div class="faq-a"><p>有。域名到期后会进入宽限期，期间仍可正常续费恢复；超过宽限期后进入赎回期，费用会明显上升。建议开启自动续费与到期提醒，避免品牌域名流失。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">中文域名和普通域名在使用上有区别吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>中文域名在访问时会自动转换为兼容的编码格式，多数浏览器可直接输入中文访问，但邮件系统与部分第三方接口对中文域名的支持不完整，建议同时注册对应的英文域名。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">SSL 证书部署后浏览器仍提示不安全怎么办？<span class="sign">+</span></button>
+          <div class="faq-a"><p>常见原因是页面内仍有图片、脚本或字体通过 http 地址加载，形成混合内容。可在控制台中检查证书链是否完整，并统一将资源引用改为 https 或相对协议地址。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">模板建站的网站可以迁移到云主机吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>可以。模板站支持导出静态页面或通过绑定独立主机的方式迁移，迁移过程中域名解析只需调整指向，不需要重新注册域名，也不会影响既有搜索引擎收录。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">企业邮箱的容量和账号数能否中途升级？<span class="sign">+</span></button>
+          <div class="faq-a"><p>支持随时升级账号数量与单账号容量，费用按剩余周期折算。升级后原有邮件与联系人数据保留，无需重新配置客户端，仅需同步新的容量信息即可。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">域名抢注失败会扣费吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>预授权只是在竞价或提交阶段冻结对应额度，抢注未成功时会在一定工作日内自动解冻返还，账户余额可继续用于其他域名订单，不产生额外手续费。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">云主机的快照会占用额外空间吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>免费快照数量有限，超出部分按实际占用的存储容量计费。建议在系统升级、批量改版或安装新插件之前手动创建一次快照，出现问题时回滚速度最快。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何把其他平台注册的域名转入？<span class="sign">+</span></button>
+          <div class="faq-a"><p>先在原注册商处解锁域名并获取转移密码，然后在狗爹中文版控制台提交转入申请，确认邮件中的授权链接后等待完成。转移期间网站解析不受影响，解析记录会在转入时一并保留。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>行业资讯与使用观察</h2>
+        <p>围绕域名、建站与网站托管的实践记录与趋势观察，帮助企业在做技术决策时多一个中文参考资料。</p>
+      </div>
+      <ul class="timeline">
+        <li>
+          <time datetime="2026-11-28">2026 年 11 月 28 日</time>
+          <h3>中文域名在企业品牌保护中的新用法</h3>
+          <p>越来越多制造与服务类企业开始将中文域名作为品牌名片的补充，用于线下物料与短视频引导。实践表明，做好域名跳转与二维码双轨部署，比单纯注册更重要。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-15">2026 年 11 月 15 日</time>
+          <h3>短域名热度回升：品牌保护与平台账号联动</h3>
+          <p>随着内容平台账号体系渗透到交易环节，四到六位短域名的关注度重新上升。企业可将短域名指向独立落地页，用于活动投放与包装溯源，减少对单一平台的依赖。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-30">2026 年 10 月 30 日</time>
+          <h3>建站模板适配移动端的三个检查点</h3>
+          <p>模板交付前的自测应覆盖首屏加载速度、表单在窄屏下的可点击区域，以及图片资源的尺寸压缩。这三项直接决定移动端用户的停留时长和询盘转化。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-12">2026 年 10 月 12 日</time>
+          <h3>网站托管升级的多地部署趋势</h3>
+          <p>面向多省客户的站点开始采用多节点托管，通过智能解析把访问分配到更近的机房。企业也更重视快照策略与备份演练，而不只依赖服务商的基础保障。</p>
+        </li>
+        <li>
+          <time datetime="2026-09-25">2026 年 9 月 25 日</time>
+          <h3>企业邮箱与域名一致的信任价值</h3>
+          <p>使用自有域名后缀的邮箱，在客户沟通与开票核对环节往往更被信任。运营上应同步配置 SPF、DKIM 与 DMARC，降低邮件被投递到垃圾箱的概率。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>从域名到上线，狗爹中文版陪你走完每一步</h2>
+          <p>需要域名方案建议、抢注提醒或建站配置咨询？联系中文顾问，获取与业务规模匹配的方案建议。</p>
+        </div>
+        <div class="copy-row">
+          <button class="btn btn-primary" id="submitBtn">提交需求</button>
+          <button class="btn btn-ghost" id="copyBtn">复制联系方式</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site" id="footer">
+  <div class="wrap foot-grid">
+    <div>
+      <h4>狗爹中文版</h4>
+      <p>专注域名注册、建站模板与网站托管的中文服务平台，服务 26 万中小企业用户，让企业上线更简单、更透明。</p>
+    </div>
+    <div>
+      <h4>产品服务</h4>
+      <ul>
+        <li><a href="#products">域名注册与续费</a></li>
+        <li><a href="#products">过期域名抢注</a></li>
+        <li><a href="#products">可视化建站模板</a></li>
+        <li><a href="#products">云主机与托管</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>支持中心</h4>
+      <ul>
+        <li><a href="#faq">常见问题解答</a></li>
+        <li><a href="#build">建站流程说明</a></li>
+        <li><a href="#news">行业资讯观察</a></li>
+        <li><a href="#contact">提交需求与工单</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>联系信息</h4>
+      <ul>
+        <li><a href="tel:4008001024">电话：400-800-1024</a></li>
+        <li><a href="mailto:support@goudie-cn.example">邮箱：support@goudie-cn.example</a></li>
+        <li>中文客服：每日 9:00 - 21:00</li>
+        <li>更新日期：2026 年 12 月 3 日</li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap foot-bottom">
+    <span>© 2026 狗爹中文版 · 域名注册与网站托管服务</span>
+    <span>内容示例仅供展示，价格与配置以实际页面为准</span>
+  </div>
+</footer>
+
+<button class="backtop" id="backtop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close" id="modalClose" aria-label="关闭">×</button>
+    <h3 id="modalTitle">提交建站与域名需求</h3>
+    <p>留下您的域名方向或建站目标，中文顾问会在一个工作日内联系您，给出配置与预算建议。</p>
+    <p><strong>服务热线：</strong>400-800-1024<br><strong>服务时间：</strong>每日 9:00 - 21:00<br><strong>邮箱：</strong>support@goudie-cn.example</p>
+    <p>预存款用户可直接在控制台提交工单，历史处理记录会自动关联到账号，便于后续追溯。</p>
+  </div>
+</div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainnav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){ nav.classList.remove('open'); burger.setAttribute('aria-expanded','false'); }
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 搜索 + 标签筛选
+  var grid = document.getElementById('cardGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chips .chip'));
+  var hint = document.getElementById('hint');
+  var emptyMsg = document.getElementById('emptyMsg');
+  var searchInput = document.getElementById('searchInput');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOK = currentCat === 'all' || card.dataset.cat === currentCat;
+      var text = (card.dataset.key + ' ' + card.textContent).toLowerCase();
+      var kwOK = kw === '' || text.indexOf(kw) !== -1;
+      var show = catOK && kwOK;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    hint.textContent = kw ? ('关键词“' + searchInput.value.trim() + '”共匹配 ' + visible + ' 项服务。') : ('共显示 ' + visible + ' 项服务。');
+    emptyMsg.hidden = visible !== 0;
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('on'); });
+      chip.classList.add('on');
+      currentCat = chip.dataset.cat;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  // 点赞
+  grid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like');
+    if(likeBtn){
+      var cnt = likeBtn.querySelector('.cnt');
+      var base = parseInt(likeBtn.dataset.base, 10);
+      if(likeBtn.classList.contains('liked')){
+        likeBtn.classList.remove('liked');
+        cnt.textContent = base;
+        showToast('已取消点赞');
+      }else{
+        likeBtn.classList.add('liked');
+        cnt.textContent = base + 1;
+        showToast('感谢点赞，已记录您的关注');
+      }
+      return;
+    }
+    var saveBtn = e.target.closest('.save');
+    if(saveBtn){
+      if(saveBtn.classList.contains('saved')){
+        saveBtn.classList.remove('saved');
+        saveBtn.textContent = '收藏';
+        showToast('已取消收藏');
+      }else{
+        saveBtn.classList.add('saved');
+        saveBtn.textContent = '已收藏';
+        showToast('已加入您的收藏列表');
+      }
+    }
+  });
+
+  // FAQ 展开折叠
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // 回到顶部
+  var backtop = document.getElementById('backtop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ backtop.classList.add('show'); }else{ backtop.classList.remove('show'); }
+  }, {passive:true});
+  backtop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // 导航高亮
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav.main a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  var obs = new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(en.isIntersecting){
+        var id = '#' + en.target.id;
+        navLinks.forEach(function(a){
+          a.classList.toggle('active', a.getAttribute('href') === id);
+        });
+      }
+    });
+  }, {rootMargin:'-45% 0px -50% 0px'});
+  sections.forEach(function(s){ if(s) obs.observe(s); });
+
+  // 复制联系方式
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var text = '狗爹中文版服务热线：400-800-1024，邮箱：support@goudie-cn.example';
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){
+        showToast('联系方式已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动记录：400-800-1024');
+      });
+    }else{
+      showToast('当前浏览器不支持自动复制：400-800-1024');
+    }
+  });
+
+  // 弹窗
+  var mask = document.getElementById('modalMask');
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    mask.classList.add('open');
+  });
+  document.getElementById('modalClose').addEventListener('click', function(){
+    mask.classList.remove('open');
+  });
+  mask.addEventListener('click', function(e){
+    if(e.target === mask) mask.classList.remove('open');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') mask.classList.remove('open');
+  });
+})();
+</script>
+</body>
+</html>
